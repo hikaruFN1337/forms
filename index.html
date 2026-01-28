@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/4bba6f4d487a8029817f63ff9101911d.jpg" type="image/x-icon">
+</head>
+<body>
+    <form action="">
+    <fieldset>
+        <legend>Inputs</legend>
+
+
+        <div class="field">
+            <label for="text">текст</label> 
+            <input type="text" placeholder="текст" required maxlength="15" minlength="3" id="text">
+        </div>
+
+
+        <div class="field">
+            <label for="num">число</label> 
+            <input type="number" id="num" required max="100" min="10">
+        </div>
+        <div class="field">
+            <label for="swar">Поиск</label> 
+            <input type="search" name="sear" id="ser" placeholder="search">
+        </div>
+            <button>Отправить</button>
+    </fieldset>
+    </form>
+            <form action="">
+                <fieldset>
+                <legend>
+                  Контакты
+                </legend>
+                <div class="field">
+                    <label for="email">
+                        Текст
+                    </label>
+                    <input type="email" placeholder="email" required id="email">
+                </div>
+                                <div class="field">
+                    <label for="email">
+                        Телефон
+                    </label>
+                    <input type="tel" placeholder="+375 (29) 630-69-95" required id="tel" pattern="^\+375\s\((?:17|25|29|33|44)\)\s\d{3}-\d{2}-\d{2}$">
+                </div>
+                <button>Отправить</button>
+                </fieldset>
+            </form>
+            <form action="">
+                <fieldset>
+                    <legend>Дата/Время</legend>
+                    <div class="field">
+                        <label for="">Дата рождения</label>
+            <input type="date" name="date" id="date" required>
+                    </div>
+                                        <div class="field">
+                        <label for="">Время</label>
+            <input type="time" name="time" id="time" required>
+                    </div>
+                </fieldset>
+            </form>
+            <form action="">
+                <fieldset>
+                    <legend>Выбор</legend>
+                <div class="fieldset">
+                    <input type="checkbox" name="agree" id="agree">
+                    <label for="agree">Я согласен</label>
+                    </fieldset>
+                </div>
+                <fieldset>
+                <div class="field">
+                    <p>Способ оплаты</p>
+                    <label for="card"><input type="radio" name="payment" id="card"> Картой</label>
+                </div>
+
+                        <div class="field">
+                    <label for="cash"><input type="radio" name="payment" id="cash"> Cash</label>
+                </div>
+                </fieldset>
+            </form>
+</body>
+</html>
